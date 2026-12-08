@@ -3,7 +3,7 @@ import { useState } from "react"
 const asset = (file: string) => `${import.meta.env.BASE_URL}assets/${file}`
 const emailHref = "mailto:info@scholasticexpeditions.org"
 
-export type ActivePage = "home" | "about" | "youth" | "adult" | "contact"
+export type ActivePage = "home" | "about" | "youth" | "adult" | "contact" | "portal"
 
 function Brand({ footer = false }: { footer?: boolean }) {
   return (
@@ -28,6 +28,7 @@ export function SiteHeader({ active }: { active: ActivePage }) {
     { label: "About", href: "#about-page", page: "about" },
     { label: "Youth Trips", href: "#youth-trips", page: "youth" },
     { label: "Adult Trips", href: "#adult-trips", page: "adult" },
+    { label: "Portal Demo", href: "#portal", page: "portal" },
   ] as const
 
   return (
@@ -98,6 +99,7 @@ export function SiteFooter() {
           <a href="#adult-trips">Explore Adult Programs</a>
           <a href="#about-page">About Us</a>
           <a href="#contact-page">Contact Info</a>
+          <a href="#portal">Portal Demo</a>
         </div>
         <div className="youth-footer-column">
           <h3>Contact Info</h3>

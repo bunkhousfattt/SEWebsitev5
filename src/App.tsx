@@ -2,6 +2,7 @@ import { useEffect, useState } from "react"
 import AboutPage from "./AboutPage"
 import AdultTrips from "./AdultTrips"
 import ContactPage from "./ContactPage"
+import PortalPage from "./portal/PortalPage"
 import { SiteFooter, SiteHeader } from "./SiteChrome"
 import YouthTrips from "./YouthTrips"
 
@@ -302,7 +303,8 @@ export default function App() {
       hash === "#about-page" ||
       hash === "#youth-trips" ||
       hash === "#adult-trips" ||
-      hash === "#contact-page"
+      hash === "#contact-page" ||
+      hash === "#portal"
     ) {
       return hash
     }
@@ -319,6 +321,7 @@ export default function App() {
         hash === "#youth-trips" ||
         hash === "#adult-trips" ||
         hash === "#contact-page" ||
+        hash === "#portal" ||
         hash === "#home" ||
         hash === ""
       ) {
@@ -335,5 +338,6 @@ export default function App() {
   if (route === "#youth-trips") return <YouthTrips />
   if (route === "#adult-trips") return <AdultTrips />
   if (route === "#contact-page") return <ContactPage />
+  if (route === "#portal") return <PortalPage />
   return <LandingPage />
 }
